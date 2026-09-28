@@ -102,6 +102,14 @@ ignore:
 theme: A4
 
 theme_config:
+  index:
+    # show the post list under the home page header so latest commits are visible
+    list: true
+  tool:
+    # list the 3 most recently updated posts above the all-year list
+    recentUpdatePost: true
+  listInfo:
+    enable: true
   menu:
     动态: /list/
     读书笔记: /tags/读书笔记/
