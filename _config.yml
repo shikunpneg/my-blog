@@ -102,45 +102,37 @@ ignore:
 theme: A4
 
 theme_config:
-  index:
-    # show the post list under the home page header so latest commits are visible
-    list: true
-  tool:
-    # list the 3 most recently updated posts above the all-year list
-    recentUpdatePost: true
-  listInfo:
-    enable: true
   menu:
     动态: /list/
     读书笔记: /tags/读书笔记/
-    诗歌: /tags/诗歌/
-    随笔: /tags/随笔/
-    灵感: /tags/灵感/
-    小说: /tags/小说/
-    算法: /tags/算法/
-    量子计算: /tags/量子计算/
-    网络安全: /tags/网络安全/
-    人工智能: /tags/人工智能/
-    开发: /tags/开发/
+    写作:
+      诗歌: /tags/诗歌/
+      随笔: /tags/随笔/
+      灵感: /tags/灵感/
+      小说: /tags/小说/
+    技术文章:
+      算法: /tags/算法/
+      量子计算: /tags/量子计算/
+      网络安全: /tags/网络安全/
+      人工智能: /tags/人工智能/
+      开发: /tags/开发/
     论文: /tags/论文/
     CV: /tags/cv/
-    杨德昌: /tags/杨德昌/
-    金基德: /tags/金基德/
-    娄烨: /tags/娄烨/
-    园子温: /tags/园子温/
-    安德烈.祖拉斯基: /tags/安德烈.祖拉斯基/
-    顾城: /tags/顾城/
-    骆一禾: /tags/骆一禾/
-    脏手指: /tags/脏手指/
-    明天的盐: /tags/明天的盐/
-    萧红: /tags/萧红/
-    林棹: /tags/林棹/
-    邱妙津: /tags/邱妙津/
-    拉斯冯提尔: /tags/lars-von-trier/
+    我所爱的一切:
+      杨德昌: /tags/杨德昌/
+      金基德: /tags/金基德/
+      娄烨: /tags/娄烨/
+      园子温: /tags/园子温/
+      安德烈.祖拉斯基: /tags/安德烈.祖拉斯基/
+      顾城: /tags/顾城/
+      骆一禾: /tags/骆一禾/
+      脏手指: /tags/脏手指/
+      明天的盐: /tags/明天的盐/
+      萧红: /tags/萧红/
+      林棹: /tags/林棹/
+      邱妙津: /tags/邱妙津/
+      拉斯冯提尔: /tags/lars-von-trier/
     其他: /tags/其他/
-  showInMenu:
-    - 动态
-    - 读书笔记
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment

@@ -7,8 +7,8 @@ public/
 db.json
 package-lock.json
 
-# Hexo theme junction (resolves npm-installed hexo-theme-a4 to themes/A4/)
-themes/
+# NOTE: themes/A4/ is the customized hexo-theme-a4 (custom home layout,
+# dropdown menu, sidebar) and MUST be tracked. Do not ignore themes/.
 
 # Editor / OS
 .vscode/
