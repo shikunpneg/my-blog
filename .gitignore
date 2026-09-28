@@ -7,6 +7,9 @@ public/
 db.json
 package-lock.json
 
+# Hexo theme junction (resolves npm-installed hexo-theme-a4 to themes/A4/)
+themes/
+
 # Editor / OS
 .vscode/
 .idea/
