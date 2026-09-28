@@ -3,6 +3,7 @@ title: 叙事学作业-《dogvile》分析
 date: 2026-07-13 09:40:51
 tags:
   - 拉斯冯提尔
+featured: true
 ---
 # dogvile之叙述
 在《叙事学》这本书中第一章叙述包含了以下几个小节：

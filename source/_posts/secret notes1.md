@@ -3,6 +3,7 @@ title: secret notes1
 subtitle: 悲伤过度，导致休克
 date: 2026-06-15 20:20:37
 tags: 诗歌
+featured: true
 ---
 悲伤过度，导致休克
 2024年08月14日 23:00 湖北
