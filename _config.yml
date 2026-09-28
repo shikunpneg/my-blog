@@ -139,7 +139,7 @@ theme_config:
 deploy:
   type: git
   repo: git@github.com:shikunpneg/my-blog.git
-  branch: main
+  branch: gh-pages
 
 # Custom scripts (LaTeX pipeline: server-side KaTeX render + KaTeX CSS inject)
 scripts:
