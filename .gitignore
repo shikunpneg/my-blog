@@ -5,7 +5,6 @@ node_modules/
 public/
 .deploy_git/
 db.json
-package-lock.json
 
 # NOTE: themes/A4/ is the customized hexo-theme-a4 (custom home layout,
 # dropdown menu, sidebar) and MUST be tracked. Do not ignore themes/.
