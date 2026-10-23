@@ -138,8 +138,8 @@ theme_config:
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: git@github.com:shikunpneg/my-blog.git
-  branch: gh-pages
+  repo: ssh://git@ssh.github.com:443/shikunpneg/my-blog.git
+  branch: main
 
 # Custom scripts (LaTeX pipeline: server-side KaTeX render + KaTeX CSS inject)
 scripts:
